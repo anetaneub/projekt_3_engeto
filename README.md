@@ -1,2 +1,2 @@
 # projekt_3_engeto
-Projekt 3: Elections Scraper
+Dobrý den, jelikož jsem se zasekla a nevím jak dál, posílám alespoń co mám a budu ráda za radu. Děkuji.
